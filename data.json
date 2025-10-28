@@ -1,0 +1,64 @@
+{
+  "skills": [
+    {
+      "title": "HTML & CSS",
+      "image": "https://images.unsplash.com/photo-1505685296765-3a2736de412f?auto=format&fit=crop&w=900&q=80",
+      "level": 97,
+      "description": "Building seamless layouts that express calmness, precision, and flow."
+    },
+    {
+      "title": "JavaScript",
+      "image": "https://images.unsplash.com/photo-1504805572947-34fad45aed93?auto=format&fit=crop&w=900&q=80",
+      "level": 90,
+      "description": "Breathing life into designs through motion, rhythm, and meaningful interactivity."
+    },
+    {
+      "title": "UI/UX Design",
+      "image": "uiUx.avif",
+      "level": 93,
+      "description": "Crafting experiences that communicate clarity, empathy, and harmony."
+    },
+    {
+      "title": "React",
+      "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=80",
+      "level": 80,
+      "description": "Designing flexible, modular components that move with elegance and purpose."
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "Serene UI",
+      "image": "serene.webp",
+      "description": "A soft and minimal design kit that emphasizes emotion and user flow."
+    },
+    {
+      "title": "Aura Portfolio",
+      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80",
+      "description": "A personal space that reflects balance between typography, depth, and grace."
+    },
+    {
+      "title": "Haven Studio",
+      "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+      "description": "A tranquil design system for elegant, minimal, and soulful interfaces."
+    }
+  ],
+
+  "interests": [
+    {
+      "title": "Aesthetic Design",
+      "image": "aes.avif",
+      "description": "Balancing tone, texture, and light to create timeless digital serenity."
+    },
+    {
+      "title": "Photography",
+      "image": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=900&q=80",
+      "description": "Capturing quiet stories of light, color, and emotion in every frame."
+    },
+    {
+      "title": "Mindful Coding",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80",
+      "description": "Writing code with care, rhythm, and gratitude — a slow art of creation."
+    }
+  ]
+}
